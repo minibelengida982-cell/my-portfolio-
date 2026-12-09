@@ -313,3 +313,13 @@ footer {
 .certificate-card a:hover {
   background: #5555aa;
 }
+
+.about-text {
+  max-width: 750px;
+  margin: 20px auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #444;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
