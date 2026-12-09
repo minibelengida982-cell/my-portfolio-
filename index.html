@@ -5,15 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>My Personal Portfolio</title>
-    <!-- CSS File -->
+
+    <!-- CSS Stylesheet -->
     <link rel="stylesheet" href="hi.css" />
   </head>
+
   <body>
-    <!-- Navigation Bar -->
+    <!-- ================================= -->
+    <!-- 1. NAVIGATION BAR -->
+    <!-- ================================= -->
+
     <header>
       <nav class="navbar">
-        <a href="#home" class="logo">MINIBEL ENGIDA </a>
-        <ul class="nav-links">
+        <a href="#home" class="logo">MINIBEL ENGIDA</a>
+        <ul class="nav-links" id="nav-links">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
@@ -23,7 +28,11 @@
         </ul>
       </nav>
     </header>
-    <!-- Home Section -->
+
+    <!-- ================================= -->
+    <!-- 2. HOME SECTION -->
+    <!-- ================================= -->
+
     <section id="home" class="home">
       <div class="home-content">
         <p class="welcome">WELCOME TO MY PORTFOLIO</p>
@@ -49,9 +58,13 @@
       </div>
     </section>
 
-    <!-- About Section -->
+    <!-- ================================= -->
+    <!-- 3. ABOUT ME SECTION -->
+    <!-- ================================= -->
+
     <section id="about" class="section">
       <h2>About Me</h2>
+
       <p class="about-text">
         I am an IT student passionate about technology, web development, and
         digital creativity. I also have an interest in video editing and graphic
@@ -60,7 +73,10 @@
       </p>
     </section>
 
-    <!-- Skills Section -->
+    <!-- ================================= -->
+    <!-- 4. SKILLS SECTION -->
+    <!-- ================================= -->
+
     <section id="skills" class="section">
       <h2>My Skills</h2>
 
@@ -76,72 +92,142 @@
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- ================================= -->
+    <!-- 5. PROJECTS SECTION -->
+    <!-- ================================= -->
+
     <section id="projects" class="section">
       <h2>My Projects</h2>
 
-      <div class="projects-container">
+      <p>Here are some of my projects and development ideas.</p>
+
+      <div class="project-container">
+        <!-- Personal Portfolio Project -->
+
         <div class="project-card">
-          <h3>University Energy Management System</h3>
+          <h3>Personal Portfolio Website</h3>
+
           <p>
-            A project concept for monitoring computer activity and reducing
-            unnecessary electricity consumption in university laboratories.
+            A personal website developed to introduce myself, showcase my
+            technical skills, display my projects, and share my certificates.
           </p>
-          <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+
+          <p>
+            <strong>Technologies:</strong>
+            HTML, CSS, JavaScript
+          </p>
+        </div>
+
+        <!-- Car Rental Management System -->
+
+        <div class="project-card">
+          <h3>Car Rental Management System</h3>
+
+          <p>
+            A proposed web-based system designed to help customers explore
+            available rental cars, view car details, and submit rental requests.
+          </p>
+
+          <p>
+            <strong>Technologies:</strong>
+            HTML, CSS, JavaScript
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- Certificates Section -->
+    <!-- ================================= -->
+    <!-- 6. CERTIFICATES SECTION -->
+    <!-- ================================= -->
 
     <section id="certificates" class="section">
       <h2>My Certificates</h2>
 
+      <p>Here are certificates from my learning journey.</p>
+
       <div class="certificate-container">
-        <div class="certificate-card">
-          <h3>Certificate 1</h3>
-          <p>Issuing Organization: Artificial Intelligence Fundamentals</p>
-          <p>Completion Date: 05/07/2026</p>
-          <a href="certificates/certificate1.pdf" target="_blank">
-            View Certificate
-          </a>
-        </div>
+        <!-- Certificate 1 -->
 
         <div class="certificate-card">
-          <h3>Certificate 2</h3>
-          <p>Issuing Organization: Android Developer Fundamentals</p>
-          <p>Completion Date: 05/08/2026</p>
-          <a href="certificates/certificate2.pdf" target="_blank">
-            View Certificate
-          </a>
+          <h3>Artificial Intelligence Fundamentals</h3>
+
+          <div class="certificate-buttons">
+            <a
+              href="certificates/certificate1.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View
+            </a>
+
+            <a href="certificates/certificate1.pdf" download> Download </a>
+          </div>
         </div>
 
-        <div class="certificate-card">
-          <h3>Certificate 3</h3>
-          <p>Issuing Organization: ChatGPT for Everyone</p>
-          <p>Completion Date: 05/09/2026</p>
-          <a href="certificates/certificate3.pdf" target="_blank">
-            View Certificate
-          </a>
-        </div>
+        <!-- Certificate 2 -->
 
         <div class="certificate-card">
-          <h3>Certificate 4</h3>
-          <p>Issuing Organization: Programming Fundamentals</p>
-          <p>Completion Date: 05/08/2026</p>
-          <a href="certificates/certificate4.pdf" target="_blank">
-            View Certificate
-          </a>
+          <h3>Android Developer Fundamentals</h3>
+
+          <div class="certificate-buttons">
+            <a
+              href="certificates/certificate2.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View
+            </a>
+
+            <a href="certificates/certificate2.pdf" download> Download </a>
+          </div>
+        </div>
+
+        <!-- Certificate 3 -->
+
+        <div class="certificate-card">
+          <h3>ChatGPT for Everyone</h3>
+
+          <div class="certificate-buttons">
+            <a
+              href="certificates/certificate3.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View
+            </a>
+
+            <a href="certificates/certificate3.pdf" download> Download </a>
+          </div>
+        </div>
+
+        <!-- Certificate 4 -->
+
+        <div class="certificate-card">
+          <h3>Programming Fundamentals</h3>
+
+          <div class="certificate-buttons">
+            <a
+              href="certificates/certificate4.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View
+            </a>
+
+            <a href="certificates/certificate4.pdf" download> Download </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- ================================= -->
+    <!-- 7. CONTACT SECTION -->
+    <!-- ================================= -->
 
-    <!-- Contact Section -->
     <section id="contact" class="section">
       <h2>Contact Me</h2>
 
+      <!-- Existing Social Media Contacts - KEEP -->
       <div class="contact-info">
         <p>
           <strong>Email:</strong>
@@ -157,7 +243,11 @@
 
         <p>
           <strong>Telegram:</strong>
-          <a href="https://t.me/kidanmehrete16" target="_blank">
+          <a
+            href="https://t.me/kidanmehrete16"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Mariam Enati
           </a>
         </p>
@@ -167,6 +257,7 @@
           <a
             href="https://www.instagram.com/kidane_mehret_enati/"
             target="_blank"
+            rel="noopener noreferrer"
           >
             Minibel
           </a>
@@ -174,18 +265,85 @@
 
         <p>
           <strong>GitHub:</strong>
-          <a href="https://github.com/minibelengida982-cell" target="_blank">
+          <a
+            href="https://github.com/minibelengida982-cell"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Visit My GitHub
           </a>
         </p>
       </div>
     </section>
 
-    <!-- Footer -->
+    <section id="send-message" class="section">
+      <p>Have a question or want to contact me? Fill out the form below.</p>
+
+      <form id="contact-form">
+        <label for="visitor-name">Your Name</label>
+        <input
+          type="text"
+          id="visitor-name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+
+        <label for="visitor-email">Your Email</label>
+        <input
+          type="email"
+          id="visitor-email"
+          name="email"
+          placeholder="Enter your email address"
+          required
+        />
+
+        <label for="visitor-phone">Phone Number</label>
+        <input
+          type="tel"
+          id="visitor-phone"
+          name="phone"
+          placeholder="Enter your phone number"
+        />
+
+        <label for="visitor-subject">Subject</label>
+        <input
+          type="text"
+          id="visitor-subject"
+          name="subject"
+          placeholder="Enter message subject"
+          required
+        />
+
+        <label for="visitor-message">Your Message</label>
+        <textarea
+          id="visitor-message"
+          name="message"
+          rows="6"
+          placeholder="Write your message here..."
+          required
+        ></textarea>
+
+        <button type="submit" id="send-button">Send Message</button>
+
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ================================= -->
+    <!-- 8. FOOTER -->
+    <!-- ================================= -->
+
     <footer>
       <p>© 2026 Minibel Engida. All Rights Reserved.</p>
     </footer>
-    <!-- JavaScript File -->
-    <script src="js/script.js"></script>
+
+    <!-- ================================= -->
+    <!-- 9. JAVASCRIPT FILE -->
+    <!-- ================================= -->
+
+    <!-- EmailJS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="hi.js"></script>
   </body>
 </html>

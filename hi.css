@@ -1,15 +1,12 @@
-/* General Settings */
+/* =========================================
+   1. GENERAL SETTINGS
+========================================= */
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
-}
-
-.section {
-  background-color: #f5f5f5;
-  padding: 60px 10%;
 }
 
 body {
@@ -19,10 +16,31 @@ body {
   line-height: 1.6;
 }
 
-/* Navigation */
+/* Common Section Styles */
+
+.section {
+  padding: 75px 5%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 32px;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+}
+
+.section p {
+  max-width: 750px;
+  margin: 0 auto 15px;
+  color: #64748b;
+}
+
+/* =========================================
+   2. NAVIGATION BAR
+========================================= */
 
 header {
-  background: white;
+  background: rgb(210, 214, 213);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
   position: sticky;
   top: 0;
@@ -56,13 +74,16 @@ header {
   text-decoration: none;
   color: #334155;
   font-weight: bold;
+  transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-  color: #2563eb;
+  color: #0b4ddc;
 }
 
-/* Home Section */
+/* =========================================
+   3. HOME SECTION
+========================================= */
 
 .home {
   min-height: 550px;
@@ -81,7 +102,7 @@ header {
 }
 
 .welcome {
-  color: #2563eb;
+  color: #0909de;
   font-weight: bold;
   margin-bottom: 15px;
 }
@@ -119,6 +140,7 @@ header {
   color: white;
   text-decoration: none;
   border-radius: 6px;
+  transition: background 0.3s ease;
 }
 
 .btn:hover {
@@ -131,7 +153,12 @@ header {
   border: 1px solid #2563eb;
 }
 
-/* Profile Image */
+.secondary-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* Home Profile Image */
 
 .home-image {
   flex: 1;
@@ -147,30 +174,31 @@ header {
   border: 6px solid #dbeafe;
 }
 
-/* General Sections */
+/* =========================================
+   4. ABOUT ME SECTION
+========================================= */
 
-.section {
-  padding: 75px 5%;
-  text-align: center;
+#about {
+  background-color: #e8f4fd;
 }
 
-.section:nth-of-type(even) {
-  background: white;
-}
-
-.section h2 {
-  font-size: 32px;
-  color: #1e3a8a;
-  margin-bottom: 25px;
-}
-
-.section p {
+.about-text {
   max-width: 750px;
-  margin: 0 auto 15px;
-  color: #64748b;
+  margin: 20px auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #444;
+  text-align: center;
+  letter-spacing: 0.3px;
 }
 
-/* Skills */
+/* =========================================
+   5. SKILLS SECTION
+========================================= */
+
+#skills {
+  background-color: #eaf7ee;
+}
 
 .skills-container {
   max-width: 900px;
@@ -186,34 +214,273 @@ header {
   border-radius: 8px;
   font-weight: bold;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
-/* Projects */
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
 
-.projects-container {
-  max-width: 900px;
-  margin: auto;
+/* =========================================
+   6. PROJECTS SECTION
+========================================= */
+
+#projects {
+  background-color: #fff3e6;
+}
+
+.project-container {
+  max-width: 1000px;
+  margin: 30px auto 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
 }
 
 .project-card {
   background: white;
   padding: 25px;
-  border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .project-card h3 {
-  margin-bottom: 15px;
   color: #2563eb;
+  margin-bottom: 15px;
 }
 
-/* Contact Links */
+.project-card p {
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* =========================================
+   7. CERTIFICATES SECTION
+========================================= */
+
+#certificates {
+  background-color: #f2ecfa;
+  padding: 60px 8%;
+}
+
+.certificate-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 35px auto 0;
+}
+
+.certificate-card {
+  flex: 1 1 250px;
+  max-width: 350px;
+  min-width: 0;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.certificate-card h3 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.certificate-card p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+/* Certificate Buttons */
+
+.certificate-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.certificate-buttons a {
+  flex: 1 1 120px;
+  padding: 11px 14px;
+  border-radius: 7px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* View Certificate - Blue */
+
+.certificate-buttons a:first-child {
+  background: #2563eb;
+}
+
+.certificate-buttons a:first-child:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+}
+
+/* Download Certificate - Green */
+
+.certificate-buttons a:last-child {
+  background: #16a34a;
+}
+
+.certificate-buttons a:last-child:hover {
+  background: #15803d;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   8. CONTACT ME SECTION
+========================================= */
+
+#contact {
+  background-color: #fbfdfd;
+}
+
+.contact-info {
+  max-width: 650px;
+  margin: auto;
+}
+
+.contact-info p {
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
 
 #contact a {
   color: #2563eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
 }
 
-/* Footer */
+#contact a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* =========================================
+   9. SEND ME A MESSAGE SECTION
+========================================= */
+
+#send-message {
+  background-color: #dfdfef;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#send-message h2 {
+  color: #1e3a8a;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+#send-message p {
+  color: #08021e;
+  margin-bottom: 30px;
+}
+
+/* Message Form Container */
+
+#send-message form {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+/* Form Labels */
+
+#send-message label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Form Input Fields */
+
+#send-message input,
+#send-message textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+#send-message input:focus,
+#send-message textarea:focus {
+  border-color: #2563eb;
+}
+
+#send-message textarea {
+  resize: vertical;
+}
+
+/* Send Message Button */
+
+#send-message button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#send-message button:hover {
+  background-color: #1e40af;
+}
+
+/* =========================================
+   10. FOOTER
+========================================= */
 
 footer {
   background: #1e293b;
@@ -222,7 +489,15 @@ footer {
   padding: 22px;
 }
 
-/* Responsive Design */
+footer p {
+  color: white;
+}
+
+/* =========================================
+   11. RESPONSIVE DESIGN
+========================================= */
+
+/* Tablets and smaller screens */
 
 @media (max-width: 800px) {
   .navbar {
@@ -255,71 +530,46 @@ footer {
   }
 }
 
-/* About Section */
-#about {
-  background-color: #e8f4fd;
-}
+/* Mobile phones */
 
-/* Skills Section */
-#skills {
-  background-color: #eaf7ee;
-}
+@media (max-width: 600px) {
+  .section {
+    padding: 45px 5%;
+  }
 
-/* Projects Section */
-#projects {
-  background-color: #fff3e6;
-}
+  .section h2 {
+    font-size: 27px;
+  }
 
-/* Certificates Section */
-#certificates {
-  background-color: #f2ecfa;
-}
+  .home-image img {
+    width: 230px;
+    height: 230px;
+  }
 
-/* Contact Section */
-#contact {
-  background-color: #e8f5f5;
-}
+  .certificate-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
 
-.certificate-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 25px;
-  margin-top: 30px;
-}
+  .certificate-buttons a {
+    flex: 1 1 120px;
+  }
 
-.certificate-card {
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  text-align: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
+  .logo {
+    font-size: 22px;
+  }
 
-.certificate-card h3 {
-  color: #333366;
-  margin-bottom: 15px;
-}
+  /* Send Message Mobile Design */
 
-.certificate-card a {
-  display: inline-block;
-  background: #333366;
-  color: white;
-  padding: 10px 20px;
-  border-radius: 6px;
-  text-decoration: none;
-  margin-top: 10px;
-}
+  #send-message {
+    padding: 40px 15px;
+  }
 
-.certificate-card a:hover {
-  background: #5555aa;
-}
+  #send-message h2 {
+    font-size: 26px;
+  }
 
-.about-text {
-  max-width: 750px;
-  margin: 20px auto;
-  font-size: 18px;
-  line-height: 1.8;
-  color: #444;
-  text-align: center;
-  letter-spacing: 0.3px;
+  #send-message form {
+    padding: 20px;
+  }
 }
