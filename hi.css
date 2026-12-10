@@ -364,35 +364,6 @@ header {
 }
 
 /* =========================================
-   8. CONTACT ME SECTION
-========================================= */
-
-#contact {
-  background-color: #fbfdfd;
-}
-
-.contact-info {
-  max-width: 650px;
-  margin: auto;
-}
-
-.contact-info p {
-  margin-bottom: 18px;
-  overflow-wrap: anywhere;
-}
-
-#contact a {
-  color: #2563eb;
-  text-decoration: none;
-  transition: color 0.3s ease;
-}
-
-#contact a:hover {
-  color: #1d4ed8;
-  text-decoration: underline;
-}
-
-/* =========================================
    9. SEND ME A MESSAGE SECTION
 ========================================= */
 
@@ -476,6 +447,35 @@ header {
 
 #send-message button:hover {
   background-color: #1e40af;
+}
+
+/* =========================================
+   8. CONTACT ME SECTION
+========================================= */
+
+#contact {
+  background-color: #fbfdfd;
+}
+
+.contact-info {
+  max-width: 650px;
+  margin: auto;
+}
+
+.contact-info p {
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+
+#contact a {
+  color: #2563eb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#contact a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
 }
 
 /* =========================================

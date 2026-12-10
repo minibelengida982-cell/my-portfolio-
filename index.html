@@ -220,6 +220,60 @@
       </div>
     </section>
 
+    <section id="send-message" class="section">
+      <p>Have a question or want to contact me? Fill out the form below.</p>
+
+      <form id="contact-form">
+        <label for="visitor-name">Your Name</label>
+        <input
+          type="text"
+          id="visitor-name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+
+        <label for="visitor-email">Your Email</label>
+        <input
+          type="email"
+          id="visitor-email"
+          name="email"
+          placeholder="Enter your email address"
+          required
+        />
+
+        <label for="visitor-phone">Phone Number</label>
+        <input
+          type="tel"
+          id="visitor-phone"
+          name="phone"
+          placeholder="Enter your phone number"
+        />
+
+        <label for="visitor-subject">Subject</label>
+        <input
+          type="text"
+          id="visitor-subject"
+          name="subject"
+          placeholder="Enter message subject"
+          required
+        />
+
+        <label for="visitor-message">Your Message</label>
+        <textarea
+          id="visitor-message"
+          name="message"
+          rows="6"
+          placeholder="Write your message here..."
+          required
+        ></textarea>
+
+        <button type="submit" id="send-button">Send Message</button>
+
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
     <!-- ================================= -->
     <!-- 7. CONTACT SECTION -->
     <!-- ================================= -->
@@ -274,60 +328,6 @@
           </a>
         </p>
       </div>
-    </section>
-
-    <section id="send-message" class="section">
-      <p>Have a question or want to contact me? Fill out the form below.</p>
-
-      <form id="contact-form">
-        <label for="visitor-name">Your Name</label>
-        <input
-          type="text"
-          id="visitor-name"
-          name="name"
-          placeholder="Enter your name"
-          required
-        />
-
-        <label for="visitor-email">Your Email</label>
-        <input
-          type="email"
-          id="visitor-email"
-          name="email"
-          placeholder="Enter your email address"
-          required
-        />
-
-        <label for="visitor-phone">Phone Number</label>
-        <input
-          type="tel"
-          id="visitor-phone"
-          name="phone"
-          placeholder="Enter your phone number"
-        />
-
-        <label for="visitor-subject">Subject</label>
-        <input
-          type="text"
-          id="visitor-subject"
-          name="subject"
-          placeholder="Enter message subject"
-          required
-        />
-
-        <label for="visitor-message">Your Message</label>
-        <textarea
-          id="visitor-message"
-          name="message"
-          rows="6"
-          placeholder="Write your message here..."
-          required
-        ></textarea>
-
-        <button type="submit" id="send-button">Send Message</button>
-
-        <p id="form-status" role="status" aria-live="polite"></p>
-      </form>
     </section>
 
     <!-- ================================= -->
