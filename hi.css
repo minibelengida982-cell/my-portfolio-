@@ -9,6 +9,17 @@
   scroll-behavior: smooth;
 }
 
+/* Dark Mode - General */
+
+body.dark-mode {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+body.dark-mode .section p {
+  color: #cbd5e1;
+}
+
 body {
   font-family: Arial, sans-serif;
   background: #f8fafc;
@@ -38,6 +49,54 @@ body {
 /* =========================================
    2. NAVIGATION BAR
 ========================================= */
+
+/* Theme Selector */
+
+.theme-selector {
+  display: flex;
+  align-items: center;
+}
+
+.theme-selector select {
+  padding: 9px 12px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.theme-selector select:hover {
+  border-color: #1d4ed8;
+}
+
+/* Dark Mode Navigation */
+
+body.dark-mode header {
+  background-color: #1e293b;
+}
+
+body.dark-mode .logo {
+  color: #60a5fa;
+}
+
+body.dark-mode .nav-links a {
+  color: #f1f5f9;
+}
+
+body.dark-mode .nav-links a:hover {
+  color: #60a5fa;
+}
+
+body.dark-mode .theme-selector select {
+  background-color: #334155;
+  color: #ffffff;
+  border-color: #64748b;
+}
 
 header {
   background: rgb(210, 214, 213);
@@ -174,6 +233,24 @@ header {
   border: 6px solid #dbeafe;
 }
 
+/* Dark Mode - Home */
+
+body.dark-mode .home {
+  background-color: #0f172a;
+}
+
+body.dark-mode .home-content h1,
+body.dark-mode .home-content h2 {
+  color: #f1f5f9;
+}
+
+body.dark-mode .home-content p {
+  color: #cbd5e1;
+}
+
+body.dark-mode .welcome {
+  color: #93c5fd;
+}
 /* =========================================
    4. ABOUT ME SECTION
 ========================================= */
@@ -192,6 +269,16 @@ header {
   letter-spacing: 0.3px;
 }
 
+/* Dark Mode - About */
+
+body.dark-mode #about {
+  background-color: #1e293b;
+}
+
+body.dark-mode #about h2,
+body.dark-mode #about .about-text {
+  color: #f1f5f9;
+}
 /* =========================================
    5. SKILLS SECTION
 ========================================= */
@@ -224,6 +311,20 @@ header {
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
 }
 
+/* Dark Mode - Skills */
+
+body.dark-mode #skills {
+  background-color: #142c25;
+}
+
+body.dark-mode #skills h2 {
+  color: #bbf7d0;
+}
+
+body.dark-mode .skill-card {
+  background-color: #334155;
+  color: #f1f5f9;
+}
 /* =========================================
    6. PROJECTS SECTION
 ========================================= */
@@ -266,6 +367,28 @@ header {
   margin-bottom: 12px;
 }
 
+/* Dark Mode - Projects */
+
+body.dark-mode #projects {
+  background-color: #332719;
+}
+
+body.dark-mode #projects h2 {
+  color: #fed7aa;
+}
+
+body.dark-mode .project-card {
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+body.dark-mode .project-card h3 {
+  color: #93c5fd;
+}
+
+body.dark-mode .project-card p {
+  color: #e2e8f0;
+}
 /* =========================================
    7. CERTIFICATES SECTION
 ========================================= */
@@ -363,8 +486,27 @@ header {
   transform: translateY(-3px);
 }
 
+/* Dark Mode - Certificates */
+
+body.dark-mode #certificates {
+  background-color: #2e2340;
+}
+
+body.dark-mode #certificates h2 {
+  color: #e9d5ff;
+}
+
+body.dark-mode .certificate-card {
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+body.dark-mode .certificate-card h3 {
+  color: #93c5fd;
+}
+
 /* =========================================
-   9. SEND ME A MESSAGE SECTION
+   9. SEND MESSAGE SECTION
 ========================================= */
 
 #send-message {
@@ -379,7 +521,7 @@ header {
   margin-bottom: 15px;
 }
 
-#send-message p {
+#send-message > p {
   color: #08021e;
   margin-bottom: 30px;
 }
@@ -387,13 +529,15 @@ header {
 /* Message Form Container */
 
 #send-message form {
-  max-width: 650px;
+  max-width: 550px;
+  width: 100%;
   margin: 0 auto;
   padding: 30px;
   background-color: #ffffff;
   border-radius: 12px;
   box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
   text-align: left;
+  box-sizing: border-box;
 }
 
 /* Form Labels */
@@ -401,7 +545,7 @@ header {
 #send-message label {
   display: block;
   margin: 15px 0 8px;
-  color: #333;
+  color: #333333;
   font-weight: bold;
 }
 
@@ -409,14 +553,27 @@ header {
 
 #send-message input,
 #send-message textarea {
+  display: block;
   width: 100%;
-  padding: 13px;
-  border: 1px solid #ccc;
+  max-width: 100%;
+  padding: 11px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #cccccc;
   border-radius: 7px;
   font-size: 15px;
   font-family: Arial, sans-serif;
   outline: none;
+  box-sizing: border-box;
   transition: border-color 0.3s;
+}
+
+#send-message input {
+  height: 44px;
+}
+
+#send-message textarea {
+  min-height: 120px;
+  resize: vertical;
 }
 
 #send-message input:focus,
@@ -424,16 +581,12 @@ header {
   border-color: #2563eb;
 }
 
-#send-message textarea {
-  resize: vertical;
-}
-
 /* Send Message Button */
 
 #send-message button {
   display: block;
   width: 100%;
-  padding: 14px;
+  padding: 13px;
   margin-top: 20px;
   background-color: #2563eb;
   color: white;
@@ -447,6 +600,45 @@ header {
 
 #send-message button:hover {
   background-color: #1e40af;
+}
+
+/* Form Status */
+
+#send-message #form-status {
+  margin-top: 15px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+/* Dark Mode - Send Message */
+
+body.dark-mode #send-message {
+  background-color: #252545;
+}
+
+body.dark-mode #send-message h2,
+body.dark-mode #send-message > p {
+  color: #f1f5f9;
+}
+
+body.dark-mode #send-message form {
+  background-color: #1e293b;
+}
+
+body.dark-mode #send-message label {
+  color: #f1f5f9;
+}
+
+body.dark-mode #send-message input,
+body.dark-mode #send-message textarea {
+  background-color: #334155;
+  color: #ffffff;
+  border-color: #64748b;
+}
+
+body.dark-mode #send-message input::placeholder,
+body.dark-mode #send-message textarea::placeholder {
+  color: #cbd5e1;
 }
 
 /* =========================================
@@ -478,6 +670,23 @@ header {
   text-decoration: underline;
 }
 
+/* Dark Mode - Contact */
+
+body.dark-mode #contact {
+  background-color: #1e293b;
+}
+
+body.dark-mode #contact h2 {
+  color: #f1f5f9;
+}
+
+body.dark-mode #contact p {
+  color: #cbd5e1;
+}
+
+body.dark-mode #contact a {
+  color: #93c5fd;
+}
 /* =========================================
    10. FOOTER
 ========================================= */
@@ -493,6 +702,12 @@ footer p {
   color: white;
 }
 
+/* Dark Mode - Footer */
+
+body.dark-mode footer {
+  background-color: #020617;
+  color: #f1f5f9;
+}
 /* =========================================
    11. RESPONSIVE DESIGN
 ========================================= */

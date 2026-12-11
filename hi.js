@@ -10,13 +10,46 @@ console.log("Welcome to my Personal Portfolio Website!");
 
 const contactForm = document.getElementById("contact-form");
 
+/* =========================================
+   FORM INPUT VALIDATION
+========================================= */
+
+// 1. NAME VALIDATION
+
+const nameInput = document.getElementById("visitor-name");
+
+if (nameInput) {
+  nameInput.addEventListener("input", function () {
+    this.value = this.value.replace(/[^A-Za-zÀ-ÖØ-öø-ÿ' -]/g, "");
+  });
+}
+
+// 2. EMAIL VALIDATION
+
+const emailInput = document.getElementById("visitor-email");
+
+if (emailInput) {
+  emailInput.addEventListener("input", function () {
+    this.setCustomValidity("");
+  });
+}
+
+// 3. PHONE VALIDATION
+
+const phoneInput = document.getElementById("visitor-phone");
+
+if (phoneInput) {
+  phoneInput.addEventListener("input", function () {
+    this.value = this.value.replace(/[^0-9]/g, "").slice(0, 10);
+  });
+}
 if (contactForm) {
   const sendButton = document.getElementById("send-button");
   const formStatus = document.getElementById("form-status");
 
   // EmailJS configuration
   const PUBLIC_KEY = "9-6sdT8nWf6-x9m9i";
-  const SERVICE_ID = "service_1nckr3n";
+  const SERVICE_ID = "service_pauuzqq";
   const TEMPLATE_ID = "template_p4iizwf";
 
   // Initialize EmailJS
@@ -51,14 +84,41 @@ if (contactForm) {
         formStatus.textContent = "Your message was sent successfully!";
         contactForm.reset();
       })
+
       .catch(function (error) {
-        console.error("EmailJS error:", error);
-        formStatus.textContent =
-          "Sorry, your message could not be sent. Please try again.";
+        console.error("EmailJS error details:", error);
+
+        const errorMessage =
+          error.text || error.message || "Unknown EmailJS error";
+
+        formStatus.textContent = "Email sending failed: " + errorMessage;
       })
+
       .finally(function () {
         sendButton.disabled = false;
         sendButton.textContent = "Send Message";
       });
+  });
+}
+
+/* =========================================
+   1. LIGHT AND DARK MODE
+========================================= */
+
+const themeSelect = document.getElementById("theme-select");
+
+if (themeSelect) {
+  // Default theme: Light Mode
+  document.body.classList.remove("dark-mode");
+
+  themeSelect.value = "light";
+
+  // Switch between Light Mode and Dark Mode
+  themeSelect.addEventListener("change", function () {
+    if (themeSelect.value === "dark") {
+      document.body.classList.add("dark-mode");
+    } else {
+      document.body.classList.remove("dark-mode");
+    }
   });
 }
